@@ -80,6 +80,7 @@ def generate_report():
                     })
 
     # Parse skipped external jobs for intelligent recommendations (strict today filter)
+    seen_ext_urls = set()
     if SKIPPED_FILE.exists():
         with open(SKIPPED_FILE, "r", encoding="utf-8") as f:
             reader = csv.reader(f)
@@ -104,7 +105,10 @@ def generate_report():
                 }
                 
                 if "External" in reason and score >= 75:
-                    external_high_matches.append(job_obj)
+                    canon_url = url.split("?")[0]
+                    if canon_url not in seen_ext_urls:
+                        seen_ext_urls.add(canon_url)
+                        external_high_matches.append(job_obj)
                 else:
                     skipped_other.append(job_obj)
 
