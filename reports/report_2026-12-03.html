@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Naukri Automation Dashboard - S Gokul Krishna</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --border-color: rgba(255, 255, 255, 0.1);
+            --primary: #38bdf8;
+            --accent: #818cf8;
+            --success: #34d399;
+            --warning: #fbbf24;
+            --text-main: #f8fafc;
+            --text-sub: #94a3b8;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 30px;
+            background-image: radial-gradient(circle at 10% 20%, rgba(56, 189, 248, 0.08) 0%, transparent 40%),
+                              radial-gradient(circle at 90% 80%, rgba(129, 140, 248, 0.08) 0%, transparent 40%);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 25px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 30px;
+        }
+        h1 {
+            font-size: 1.8rem;
+            margin: 0;
+            background: linear-gradient(135deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .subtitle {
+            color: var(--text-sub);
+            font-size: 0.95rem;
+            margin-top: 5px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 35px;
+        }
+        .stat-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 20px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+        }
+        .stat-value {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-top: 10px;
+        }
+        .stat-label {
+            font-size: 0.85rem;
+            color: var(--text-sub);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .section-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .table-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(12px);
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        th, td {
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        th {
+            color: var(--text-sub);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+        tr:hover {
+            background: rgba(255, 255, 255, 0.03);
+        }
+        .badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 600;
+        }
+        .score-high {
+            background: rgba(52, 211, 153, 0.2);
+            color: #34d399;
+            border: 1px solid rgba(52, 211, 153, 0.3);
+        }
+        .badge-success {
+            background: rgba(56, 189, 248, 0.2);
+            color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+        .badge-info {
+            background: rgba(129, 140, 248, 0.2);
+            color: #818cf8;
+        }
+        .tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.08);
+            color: #cbd5e1;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            margin-right: 4px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 7px 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .btn-apply {
+            background: linear-gradient(135deg, #38bdf8, #0284c7);
+            color: #ffffff;
+        }
+        .btn-apply:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: #f1f5f9;
+        }
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>Naukri Job Intelligence & Automation Dashboard</h1>
+                <div class="subtitle">Candidate: <strong>S Gokul Krishna</strong> | DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD</div>
+            </div>
+            <div style="text-align: right;">
+                <div style="background: rgba(52, 211, 153, 0.15); border: 1px solid rgba(52, 211, 153, 0.3); color: #34d399; padding: 6px 14px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 6px;">
+                    <span style="width: 8px; height: 8px; background: #34d399; border-radius: 50%; display: inline-block;"></span> LIVE REFRESHED: December 03, 2026 - 02:56 AM
+                </div>
+            </div>
+        </header>
+
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Auto-Applied Today</div>
+                <div class="stat-value">17</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Recommended External Jobs</div>
+                <div class="stat-value" style="color: var(--accent);">48</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Profile Visibility Status</div>
+                <div class="stat-value" style="color: var(--success); font-size: 1.3rem; margin-top: 15px;">🟢 Active Today</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">DevOps & Backend Ratio</div>
+                <div class="stat-value" style="font-size: 1.4rem; color: #f472b6; margin-top: 15px;">
+                    4 DevOps / 2 Backend
+                </div>
+            </div>
+        </div>
+
+        <div class="section-title">🌟 High-Priority External Jobs (Manual Apply Recommended)</div>
+        <div class="table-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Match Score</th>
+                        <th>Job Title</th>
+                        <th>Company</th>
+                        <th>Skill Tags</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr>
+            <td><span class="badge score-high">98% Match</span></td>
+            <td><strong>Python Full Stack Software Engineer</strong></td>
+            <td>TESTQ Technologies</td>
+            <td><span class="tag">Python</span><span class="tag">FullStack</span><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-python-full-stack-software-engineer-testq-technologies-limited-remote-1-to-6-years-271126500595" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">95% Match</span></td>
+            <td><strong>Software Engineer 1 - DevOps</strong></td>
+            <td>Circles</td>
+            <td><span class="tag">DevOps</span><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-software-engineer-1-devops-circles-gurugram-bengaluru-1-to-6-years-021226504123" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">90% Match</span></td>
+            <td><strong>Software Engineer, Python</strong></td>
+            <td>Natwest Digitalx</td>
+            <td><span class="tag">Python</span><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-software-engineer-python-natwest-digital-services-india-pvt-ltd-bengaluru-2-to-5-years-011226913187" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">90% Match</span></td>
+            <td><strong>Infrastructure Specialist-AWS Platform</strong></td>
+            <td>IBM</td>
+            <td><span class="tag">Platform</span><span class="tag">AWS</span></td>
+            <td><a href="https://www.naukri.com/job-listings-infrastructure-specialist-aws-platform-ibm-india-pvt-limited-bengaluru-2-to-4-years-271126921056" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">85% Match</span></td>
+            <td><strong>Data Platform Engineer</strong></td>
+            <td>Accenture</td>
+            <td><span class="tag">Platform</span></td>
+            <td><a href="https://www.naukri.com/job-listings-data-platform-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-261126938952" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">85% Match</span></td>
+            <td><strong>Sr Platform Engineer</strong></td>
+            <td>CBA Cross Border Associates</td>
+            <td><span class="tag">Platform</span></td>
+            <td><a href="https://www.naukri.com/job-listings-sr-platform-engineer-cba-cross-border-associates-bengaluru-2-to-6-years-301126503258" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">85% Match</span></td>
+            <td><strong>DevOps /Cloud Engineer</strong></td>
+            <td>Sayyam Investments</td>
+            <td><span class="tag">DevOps</span></td>
+            <td><a href="https://www.naukri.com/job-listings-devops-cloud-engineer-sayyam-investments-private-limited-bengaluru-1-to-3-years-301126502977" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">85% Match</span></td>
+            <td><strong>Software Engineer II (AWS, Kubernetes)</strong></td>
+            <td>Guidewire Software</td>
+            <td><span class="tag">Software Eng</span><span class="tag">AWS</span></td>
+            <td><a href="https://www.naukri.com/job-listings-software-engineer-ii-aws-kubernetes-guidewire-software-inc-bengaluru-2-to-4-years-261126505754" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">85% Match</span></td>
+            <td><strong>DevOps Engineer</strong></td>
+            <td>Infovision Labs</td>
+            <td><span class="tag">DevOps</span></td>
+            <td><a href="https://www.naukri.com/job-listings-devops-engineer-infovision-labs-bengaluru-2-to-6-years-261126504012" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">85% Match</span></td>
+            <td><strong>DevOps Engineer</strong></td>
+            <td>Acmasoft</td>
+            <td><span class="tag">DevOps</span></td>
+            <td><a href="https://www.naukri.com/job-listings-devops-engineer-acmasoft-web-solutions-remote-2-to-5-years-021226503119" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">85% Match</span></td>
+            <td><strong>Data Platform Engineer</strong></td>
+            <td>Accenture</td>
+            <td><span class="tag">Platform</span></td>
+            <td><a href="https://www.naukri.com/job-listings-data-platform-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-301126910290" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">85% Match</span></td>
+            <td><strong>DevOps Engineer</strong></td>
+            <td>Xorstack</td>
+            <td><span class="tag">DevOps</span></td>
+            <td><a href="https://www.naukri.com/job-listings-devops-engineer-xorstack-bengaluru-2-to-3-years-021226502387" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">80% Match</span></td>
+            <td><strong>Custom Software Engineer</strong></td>
+            <td>Accenture</td>
+            <td><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-301126915429" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">80% Match</span></td>
+            <td><strong>Custom Software Engineer</strong></td>
+            <td>Accenture</td>
+            <td><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-301126914965" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">80% Match</span></td>
+            <td><strong>Custom Software Engineer</strong></td>
+            <td>Accenture</td>
+            <td><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-301126913716" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">80% Match</span></td>
+            <td><strong>AI Native Software Engineer</strong></td>
+            <td>Accenture</td>
+            <td><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-ai-native-software-engineer-accenture-solutions-pvt-ltd-bengaluru-1-to-6-years-301126912590" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">80% Match</span></td>
+            <td><strong>Custom Software Engineer</strong></td>
+            <td>Accenture</td>
+            <td><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-301126910856" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">80% Match</span></td>
+            <td><strong>Custom Software Engineer</strong></td>
+            <td>Accenture</td>
+            <td><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-301126910818" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">80% Match</span></td>
+            <td><strong>Custom Software Engineer</strong></td>
+            <td>Accenture</td>
+            <td><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-301126910413" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge score-high">80% Match</span></td>
+            <td><strong>Custom Software Engineer</strong></td>
+            <td>Accenture</td>
+            <td><span class="tag">Software Eng</span></td>
+            <td><a href="https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-301126910197" target="_blank" class="btn btn-apply">Apply on Company Site ↗</a></td>
+        </tr>
+        
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section-title">🤖 Today's Auto-Applied Naukri Jobs</div>
+        <div class="table-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Job Title</th>
+                        <th>Company</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                        <th>Link</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:12:28</td>
+            <td><strong>IT Infrastructure Analyst</strong></td>
+            <td>Interspence Solutions Llp</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-it-infrastructure-analyst-interspence-solutions-llp-pune-bengaluru-mumbai-all-areas-2-to-5-years-161026000242" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:12:39</td>
+            <td><strong>Devops Support Engineer</strong></td>
+            <td>Infosys</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-devops-support-engineer-infosys-pune-bengaluru-1-to-3-years-121126029736" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:13:08</td>
+            <td><strong>API Automation Engineer</strong></td>
+            <td>Qapitol Qa</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-api-automation-engineer-qapitol-qa-bengaluru-2-to-4-years-011226010735" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:14:59</td>
+            <td><strong>Forward Deployed Software Engineer</strong></td>
+            <td>Talent21</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-forward-deployed-software-engineer-talent21-new-delhi-bengaluru-2-to-8-years-281126010443" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:15:26</td>
+            <td><strong>Full-Stack Developers</strong></td>
+            <td>Leading Client</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-full-stack-developers-talent-corps-bengaluru-2-to-7-years-291026903549" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:15:43</td>
+            <td><strong>DevOps Engineer</strong></td>
+            <td>Cyient</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-devops-engineer-cyient-limited-bengaluru-2-to-5-years-271126010826" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:16:49</td>
+            <td><strong>MLOps Engineer (AWS, SageMaker, Terraform, DevOps)-L</strong></td>
+            <td>Infosys</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-mlops-engineer-aws-sagemaker-terraform-devops-l-infosys-hyderabad-pune-bengaluru-2-to-5-years-260826029763" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:21:22</td>
+            <td><strong>Software Engineer - AI First</strong></td>
+            <td>Bonterra</td>
+            <td>Hyderabad</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-software-engineer-ai-first-bonterra-hyderabad-1-to-4-years-021226048730" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:23:21</td>
+            <td><strong>Python Developer</strong></td>
+            <td>Tenacious Hr Solution</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-python-developer-tenacious-hr-solution-bengaluru-delhi-ncr-mumbai-all-areas-2-to-7-years-011226008798" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:26:18</td>
+            <td><strong>Odoo Python Developer</strong></td>
+            <td>Sailotech</td>
+            <td>Hyderabad</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-odoo-python-developer-sailotech-hyderabad-0-to-3-years-021226023451" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:33:10</td>
+            <td><strong>DevOps & Security Engineer</strong></td>
+            <td>Metro Mindz Software</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-devops-security-engineer-metro-mindz-software-bengaluru-1-to-2-years-021226018674" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:33:25</td>
+            <td><strong>AWS Cloud Full Stack Developer</strong></td>
+            <td>The Glove</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-aws-cloud-full-stack-developer-the-glove-bengaluru-2-to-6-years-011226024623" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:33:37</td>
+            <td><strong>QA Automation Engineer</strong></td>
+            <td>Naukri E-hire</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-qa-automation-engineer-naukri-e-hire-bengaluru-1-to-2-years-011226024298" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:34:24</td>
+            <td><strong>Automation Engineer</strong></td>
+            <td>KAS Services</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-automation-engineer-kas-services-bengaluru-1-to-3-years-301126021087" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:35:09</td>
+            <td><strong>Data Analystics with Power Apps Automation</strong></td>
+            <td>Cyient</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-data-analystics-with-power-apps-automation-cyient-limited-bengaluru-1-to-3-years-271126013098" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:35:21</td>
+            <td><strong>Fullstack Developer</strong></td>
+            <td>Deloitte Shared Services India</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-fullstack-developer-deloitte-shared-services-india-bengaluru-2-to-6-years-120626008685" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+        <tr>
+            <td style="font-size: 0.85rem; color: #94a3b8;">2026-12-03 02:35:56</td>
+            <td><strong>Software Developer - Office / Hybrid ( Freshers Can apply)</strong></td>
+            <td>Softtech</td>
+            <td>Bengaluru</td>
+            <td><span class="badge badge-success">APPLIED</span></td>
+            <td><a href="https://www.naukri.com/job-listings-software-developer-office-hybrid-freshers-can-apply-softtech-hyderabad-bengaluru-delhi-ncr-0-to-5-years-261126009980" target="_blank" class="btn btn-secondary">View Job ↗</a></td>
+        </tr>
+        
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
