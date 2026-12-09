@@ -1,22 +1,22 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 09, 2026 - 05:29 PM  
+**Date**: December 09, 2026 - 06:27 PM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
 
 ## 📈 Executive Summary
 
-- **Total Jobs Auto-Applied Today**: `8`
-- **Recommended High-Match External Jobs**: `71`
+- **Total Jobs Auto-Applied Today**: `14`
+- **Recommended High-Match External Jobs**: `75`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
 ### Category Distribution
 - **DevOps Roles**: 1
 - **Backend Developer Roles**: 0
 - **FastAPI Developer Roles**: 0
-- **Python Developer Roles**: 2
-- **Platform & Full Stack Roles**: 3
-- **Software Engineering Roles**: 2
+- **Python Developer Roles**: 4
+- **Platform & Full Stack Roles**: 4
+- **Software Engineering Roles**: 5
 
 ---
 
@@ -39,11 +39,11 @@
 | **85%** | Software Development Engineer II (DevOps) | JioHotstar | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-software-development-engineer-ii-devops-disney-hotstar-bengaluru-2-to-4-years-071226502605) |
 | **85%** | Data Platform Engineer | Accenture | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-data-platform-engineer-accenture-solutions-pvt-ltd-hyderabad-2-to-5-years-091226915141) |
 | **85%** | Cloud Platform Engineer | Accenture | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-cloud-platform-engineer-accenture-solutions-pvt-ltd-hyderabad-2-to-7-years-091226914704) |
-| **80%** | Custom Software Engineer | Accenture | `Software Eng` | [Apply Now 🔗](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-091226917539) |
+| **85%** | Cloud Platform Engineer | Accenture | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-cloud-platform-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-091226917869) |
 
 ---
 
-## 🤖 Auto-Applied Naukri Jobs (8)
+## 🤖 Auto-Applied Naukri Jobs (14)
 
 | Time | Job Title | Company | Location | Status | Link |
 | :--- | :--- | :--- | :--- | :---: | :--- |
@@ -55,3 +55,9 @@
 | 17:09:35 | Fullstack Developer | Ramxora Private Limited (Ramxora.AI) | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-ramxora-private-limited-ramxora-ai-bengaluru-2-to-3-years-041226009944) |
 | 17:09:47 | Fullstack Developer | Deloitte Shared Services India | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-deloitte-shared-services-india-bengaluru-2-to-6-years-120626008685) |
 | 17:10:06 | DevOps & Security Engineer | Metro Mindz Software | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-devops-security-engineer-metro-mindz-software-bengaluru-1-to-2-years-021226018674) |
+| 17:39:40 | Software Engineer - QT, QML | Tekskills | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-qt-qml-tekskills-bengaluru-2-to-4-years-091226053781) |
+| 17:41:44 | Fullstack Developer | SyncUp | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-myraid-bengaluru-1-to-3-years-081226021176) |
+| 17:42:07 | MLOPS Engineer | Embitel Technologies | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-mlops-engineer-embitel-technologies-bengaluru-2-to-7-years-071226034607) |
+| 17:44:01 | IT Infrastructure Analyst | Interspence Solutions Llp | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-it-infrastructure-analyst-interspence-solutions-llp-pune-bengaluru-mumbai-all-areas-2-to-5-years-161026000242) |
+| 17:48:53 | Python Developer | Mediamint | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-python-developer-mediamint-hyderabad-2-to-4-years-101126010635) |
+| 17:50:10 | Python with Agentic AI | Calpion Software Technologies | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-python-with-agentic-ai-calpion-software-technologies-coimbatore-bengaluru-2-to-8-years-091226030548) |
