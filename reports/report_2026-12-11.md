@@ -1,5 +1,5 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 11, 2026 - 08:20 PM  
+**Date**: December 11, 2026 - 09:15 PM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
@@ -7,7 +7,7 @@
 ## 📈 Executive Summary
 
 - **Total Jobs Auto-Applied Today**: `14`
-- **Recommended High-Match External Jobs**: `65`
+- **Recommended High-Match External Jobs**: `69`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
 ### Category Distribution
@@ -32,6 +32,7 @@
 | **90%** | Infrastructure Specialist-AWS Platform | IBM | `Platform, AWS` | [Apply Now 🔗](https://www.naukri.com/job-listings-infrastructure-specialist-aws-platform-ibm-india-pvt-limited-bengaluru-2-to-4-years-041226923897) |
 | **90%** | Software Engineer - Python and K8s | Canonical | `Python, Software Eng` | [Apply Now 🔗](https://www.naukri.com/job-listings-software-engineer-python-and-k8s-canonical-remote-2-to-4-years-111226504136) |
 | **90%** | Sr Python Backend Engineer | Bitcoding Solutions | `Python, Backend` | [Apply Now 🔗](https://www.naukri.com/job-listings-sr-python-backend-engineer-bitcoding-solutions-remote-2-to-5-years-041226502447) |
+| **90%** | Backend Developer - Python | Gridlogics Technologies | `Python, Backend` | [Apply Now 🔗](https://www.naukri.com/job-listings-backend-developer-python-gridlogics-technologies-pvt-ltd-bengaluru-4-to-6-years-180526500059) |
 | **85%** | DevOps Engineer 2 | Illuminz | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-devops-engineer-2-illumina-inc-bengaluru-2-to-7-years-101226503552) |
 | **85%** | Senior Rack Scale Virtual Platform Validation Engineer | Advanced Micro Devices (AMD) | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-senior-rack-scale-virtual-platform-validation-engineer-advanced-micro-devices-inc-bengaluru-0-to-8-years-101226502151) |
 | **85%** | DevOps Engineer | ICS Mobile | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-devops-engineer-ics-mobile-pvt-ltd-bengaluru-2-to-6-years-091226500794) |
@@ -39,7 +40,6 @@
 | **85%** | Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu | Canonical | `Software Eng, Linux` | [Apply Now 🔗](https://www.naukri.com/job-listings-graduate-software-engineer-open-source-and-linux-canonical-ubuntu-canonical-remote-2-to-4-years-111226504120) |
 | **85%** | DevOps & Observability Engineer | Zynapte Technologies | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-devops-observability-engineer-zynapte-technologies-remote-2-to-5-years-111226504077) |
 | **85%** | DevOps - MLOps - Release Engineer | Ericsson | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-devops-mlops-release-engineer-ericsson-india-global-services-pvt-ltd-bengaluru-2-to-10-years-111226503215) |
-| **85%** | Cloud Platform Engineer | Accenture | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-cloud-platform-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-091226917869) |
 
 ---
 
