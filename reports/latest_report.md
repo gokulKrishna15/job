@@ -1,13 +1,13 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 15, 2026 - 11:54 PM  
+**Date**: December 16, 2026 - 12:48 AM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
 
 ## 📈 Executive Summary
 
-- **Total Jobs Auto-Applied Today**: `13`
-- **Recommended High-Match External Jobs**: `97`
+- **Total Jobs Auto-Applied Today**: `12`
+- **Recommended High-Match External Jobs**: `81`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
 ### Category Distribution
@@ -15,7 +15,7 @@
 - **Backend Developer Roles**: 0
 - **FastAPI Developer Roles**: 0
 - **Python Developer Roles**: 0
-- **Platform & Full Stack Roles**: 6
+- **Platform & Full Stack Roles**: 5
 - **Software Engineering Roles**: 5
 
 ---
@@ -43,20 +43,19 @@
 
 ---
 
-## 🤖 Auto-Applied Naukri Jobs (13)
+## 🤖 Auto-Applied Naukri Jobs (12)
 
 | Time | Job Title | Company | Location | Status | Link |
 | :--- | :--- | :--- | :--- | :---: | :--- |
-| 23:03:50 | Software Engineer RF Algorithms | Emerson | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-rf-algorithms-emerson-bengaluru-1-to-3-years-151226032230) |
-| 23:04:56 | Devops Engineer | The Glove | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-devops-engineer-the-glove-bengaluru-delhi-ncr-mumbai-all-areas-2-to-6-years-151226015938) |
-| 23:05:07 | Akamai - Hiring - Platform Operation Engineer II | Akamai | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-akamai-hiring-platform-operation-engineer-ii-akamai-bengaluru-2-to-4-years-141226018934) |
-| 23:06:34 | Senior Software Engineer | Info Edge | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-senior-software-engineer-info-edge-bengaluru-1-to-3-years-111226022218) |
-| 23:06:49 | Devops Support Engineer | Infosys | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-devops-support-engineer-infosys-pune-bengaluru-1-to-3-years-121126029736) |
-| 23:07:16 | Fullstack Developer | Edroy Consigliere | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-edroy-consigliere-chennai-bengaluru-mumbai-all-areas-2-to-7-years-101226013082) |
-| 23:08:01 | Software Engineer - QT, QML | Tekskills | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-qt-qml-tekskills-bengaluru-2-to-4-years-091226053781) |
-| 23:10:18 | Fullstack Developer | SyncUp | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-myraid-bengaluru-1-to-3-years-081226021176) |
-| 23:14:58 | IT Executive IT Infrastructure and System Administration | Bhrunda Infra | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-it-executive-it-infrastructure-and-system-administration-bhrunda-infra-hyderabad-2-to-7-years-151226025985) |
-| 23:33:33 | Full Stack Developer - Work From Home | Sataware Technologies | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-full-stack-developer-work-from-home-sataware-technologies-bengaluru-0-to-2-years-141226000331) |
-| 23:33:53 | AWS Cloud Full Stack Developer | The Glove | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-aws-cloud-full-stack-developer-the-glove-bengaluru-2-to-6-years-011226024623) |
-| 23:34:38 | Fullstack Developer | Deloitte Shared Services India | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-deloitte-shared-services-india-bengaluru-2-to-6-years-120626008685) |
-| 23:35:06 | MLOps Engineer (2-9 Years) | Infosys | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-mlops-engineer-2-9-years-infosys-hyderabad-ahmedabad-bengaluru-2-to-7-years-091126005909) |
+| 00:01:25 | Software Engineer RF Algorithms | Emerson | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-rf-algorithms-emerson-bengaluru-1-to-3-years-151226032230) |
+| 00:02:13 | Devops Engineer | The Glove | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-devops-engineer-the-glove-bengaluru-delhi-ncr-mumbai-all-areas-2-to-6-years-151226015938) |
+| 00:02:25 | Akamai - Hiring - Platform Operation Engineer II | Akamai | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-akamai-hiring-platform-operation-engineer-ii-akamai-bengaluru-2-to-4-years-141226018934) |
+| 00:03:57 | Senior Software Engineer | Info Edge | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-senior-software-engineer-info-edge-bengaluru-1-to-3-years-111226022218) |
+| 00:04:12 | Devops Support Engineer | Infosys | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-devops-support-engineer-infosys-pune-bengaluru-1-to-3-years-121126029736) |
+| 00:04:38 | Fullstack Developer | Edroy Consigliere | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-edroy-consigliere-chennai-bengaluru-mumbai-all-areas-2-to-7-years-101226013082) |
+| 00:05:23 | Software Engineer - QT, QML | Tekskills | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-qt-qml-tekskills-bengaluru-2-to-4-years-091226053781) |
+| 00:11:26 | IT Executive IT Infrastructure and System Administration | Bhrunda Infra | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-it-executive-it-infrastructure-and-system-administration-bhrunda-infra-hyderabad-2-to-7-years-151226025985) |
+| 00:28:28 | Full Stack Developer - Work From Home | Sataware Technologies | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-full-stack-developer-work-from-home-sataware-technologies-bengaluru-0-to-2-years-141226000331) |
+| 00:28:47 | AWS Cloud Full Stack Developer | The Glove | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-aws-cloud-full-stack-developer-the-glove-bengaluru-2-to-6-years-011226024623) |
+| 00:29:33 | Fullstack Developer | Deloitte Shared Services India | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-deloitte-shared-services-india-bengaluru-2-to-6-years-120626008685) |
+| 00:30:01 | MLOps Engineer (2-9 Years) | Infosys | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-mlops-engineer-2-9-years-infosys-hyderabad-ahmedabad-bengaluru-2-to-7-years-091126005909) |
