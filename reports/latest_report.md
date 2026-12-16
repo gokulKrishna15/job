@@ -1,5 +1,5 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 16, 2026 - 03:10 PM  
+**Date**: December 16, 2026 - 03:59 PM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
@@ -59,8 +59,8 @@
 | 00:28:47 | AWS Cloud Full Stack Developer | The Glove | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-aws-cloud-full-stack-developer-the-glove-bengaluru-2-to-6-years-011226024623) |
 | 00:29:33 | Fullstack Developer | Deloitte Shared Services India | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-deloitte-shared-services-india-bengaluru-2-to-6-years-120626008685) |
 | 00:30:01 | MLOps Engineer (2-9 Years) | Infosys | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-mlops-engineer-2-9-years-infosys-hyderabad-ahmedabad-bengaluru-2-to-7-years-091126005909) |
-| 14:27:03 | Site Reliability Engineer | Tanla Platforms | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-site-reliability-engineer-tanla-platforms-chennai-bengaluru-2-to-5-years-171126017180) |
-| 14:30:19 | Automation Engineer | Intercontinental Exchange (ICE) | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-automation-engineer-intercontinental-exchange-ice-hyderabad-2-to-4-years-161226026091) |
-| 14:54:13 | Full Stack Developer (AI-Enabled) | Zenara Technologies | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-full-stack-developer-ai-enabled-zenara-technologies-bengaluru-2-to-5-years-161226027103) |
-| 15:02:52 | System Admin - Infra & Cloud: Infrastructure Security Engineer | ZEISS | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-system-admin-infra-cloud-infrastructure-security-engineer-zeiss-bengaluru-2-to-6-years-161226018851) |
-| 15:06:53 | Software Engineer | ABB | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-abb-india-limited-bengaluru-2-to-5-years-161226041362) |
+| 15:12:11 | Software Engineer | ABB | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-abb-india-limited-bengaluru-2-to-5-years-161226041362) |
+| 15:12:33 | Site Reliability Engineer | Tanla Platforms | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-site-reliability-engineer-tanla-platforms-chennai-bengaluru-2-to-5-years-171126017180) |
+| 15:21:26 | Automation Engineer | Intercontinental Exchange (ICE) | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-automation-engineer-intercontinental-exchange-ice-hyderabad-2-to-4-years-161226026091) |
+| 15:44:08 | Full Stack Developer (AI-Enabled) | Zenara Technologies | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-full-stack-developer-ai-enabled-zenara-technologies-bengaluru-2-to-5-years-161226027103) |
+| 15:52:14 | System Admin - Infra & Cloud: Infrastructure Security Engineer | ZEISS | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-system-admin-infra-cloud-infrastructure-security-engineer-zeiss-bengaluru-2-to-6-years-161226018851) |
