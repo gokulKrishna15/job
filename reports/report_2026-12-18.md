@@ -1,5 +1,5 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 18, 2026 - 10:20 AM  
+**Date**: December 18, 2026 - 11:10 AM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
@@ -7,7 +7,7 @@
 ## 📈 Executive Summary
 
 - **Total Jobs Auto-Applied Today**: `17`
-- **Recommended High-Match External Jobs**: `80`
+- **Recommended High-Match External Jobs**: `79`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
 ### Category Distribution
@@ -47,20 +47,20 @@
 
 | Time | Job Title | Company | Location | Status | Link |
 | :--- | :--- | :--- | :--- | :---: | :--- |
-| 09:33:07 | Cloud Engineer | Hinduja Global Solutions (HGS) | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-cloud-engineer-hinduja-global-solutions-hgs-bengaluru-2-to-7-years-171226023206) |
-| 09:33:40 | Software Engineer | ABB | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-abb-india-limited-bengaluru-2-to-5-years-161226041362) |
-| 09:33:52 | Devops Engineer | The Glove | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-devops-engineer-the-glove-bengaluru-delhi-ncr-mumbai-all-areas-2-to-6-years-151226015938) |
-| 09:34:03 | Devops Support Engineer | Infosys | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-devops-support-engineer-infosys-pune-bengaluru-1-to-3-years-121126029736) |
-| 09:34:25 | Site Reliability Engineer | Tanla Platforms | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-site-reliability-engineer-tanla-platforms-chennai-bengaluru-2-to-5-years-171126017180) |
-| 09:34:36 | Software Engineer RF Algorithms | Emerson | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-rf-algorithms-emerson-bengaluru-1-to-3-years-151226032230) |
-| 09:35:20 | Akamai - Hiring - Platform Operation Engineer II | Akamai | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-akamai-hiring-platform-operation-engineer-ii-akamai-bengaluru-2-to-4-years-141226018934) |
-| 09:36:44 | Senior Software Engineer | Info Edge | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-senior-software-engineer-info-edge-bengaluru-1-to-3-years-111226022218) |
-| 09:41:38 | Software Engineer | Naukri E-hire | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-naukri-e-hire-hyderabad-2-to-5-years-171226034114) |
-| 09:57:58 | Fullstack Developer | Deloitte Shared Services India | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-deloitte-shared-services-india-bengaluru-2-to-6-years-120626008685) |
-| 09:58:22 | AWS Cloud Full Stack Developer | The Glove | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-aws-cloud-full-stack-developer-the-glove-bengaluru-2-to-6-years-011226024623) |
-| 09:59:27 | Full Stack Developer - Work From Home | Sataware Technologies | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-full-stack-developer-work-from-home-sataware-technologies-bengaluru-0-to-2-years-141226000331) |
-| 10:03:10 | CAE Automation Engineer | Satven | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-cae-automation-engineer-satven-hyderabad-1-to-5-years-171226018020) |
-| 10:04:18 | Urgent Hiring For Avionics Software Developer (DO178) | Capgemini | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-urgent-hiring-for-avionics-software-developer-do178-capgemini-bengaluru-2-to-7-years-171226035853) |
-| 10:04:37 | IQVIA- Fullstack (Mern Developer) | Naukri E-hire | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-iqvia-fullstack-mern-developer-naukri-e-hire-bengaluru-2-to-4-years-171226013152) |
-| 10:05:18 | Full Stack Developer (AI-Enabled) | Zenara Technologies | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-full-stack-developer-ai-enabled-zenara-technologies-bengaluru-2-to-5-years-161226027103) |
-| 10:13:26 | System Admin - Infra & Cloud: Infrastructure Security Engineer | ZEISS | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-system-admin-infra-cloud-infrastructure-security-engineer-zeiss-bengaluru-2-to-6-years-161226018851) |
+| 10:22:52 | Cloud Engineer | Hinduja Global Solutions (HGS) | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-cloud-engineer-hinduja-global-solutions-hgs-bengaluru-2-to-7-years-171226023206) |
+| 10:23:26 | Software Engineer | ABB | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-abb-india-limited-bengaluru-2-to-5-years-161226041362) |
+| 10:23:37 | Devops Engineer | The Glove | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-devops-engineer-the-glove-bengaluru-delhi-ncr-mumbai-all-areas-2-to-6-years-151226015938) |
+| 10:23:53 | Devops Support Engineer | Infosys | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-devops-support-engineer-infosys-pune-bengaluru-1-to-3-years-121126029736) |
+| 10:24:11 | Site Reliability Engineer | Tanla Platforms | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-site-reliability-engineer-tanla-platforms-chennai-bengaluru-2-to-5-years-171126017180) |
+| 10:24:21 | Software Engineer RF Algorithms | Emerson | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-rf-algorithms-emerson-bengaluru-1-to-3-years-151226032230) |
+| 10:25:06 | Akamai - Hiring - Platform Operation Engineer II | Akamai | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-akamai-hiring-platform-operation-engineer-ii-akamai-bengaluru-2-to-4-years-141226018934) |
+| 10:26:29 | Senior Software Engineer | Info Edge | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-senior-software-engineer-info-edge-bengaluru-1-to-3-years-111226022218) |
+| 10:31:31 | Software Engineer | Naukri E-hire | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-software-engineer-naukri-e-hire-hyderabad-2-to-5-years-171226034114) |
+| 10:47:51 | Fullstack Developer | Deloitte Shared Services India | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-deloitte-shared-services-india-bengaluru-2-to-6-years-120626008685) |
+| 10:48:14 | AWS Cloud Full Stack Developer | The Glove | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-aws-cloud-full-stack-developer-the-glove-bengaluru-2-to-6-years-011226024623) |
+| 10:49:20 | Full Stack Developer - Work From Home | Sataware Technologies | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-full-stack-developer-work-from-home-sataware-technologies-bengaluru-0-to-2-years-141226000331) |
+| 10:52:43 | CAE Automation Engineer | Satven | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-cae-automation-engineer-satven-hyderabad-1-to-5-years-171226018020) |
+| 10:53:50 | Urgent Hiring For Avionics Software Developer (DO178) | Capgemini | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-urgent-hiring-for-avionics-software-developer-do178-capgemini-bengaluru-2-to-7-years-171226035853) |
+| 10:54:10 | IQVIA- Fullstack (Mern Developer) | Naukri E-hire | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-iqvia-fullstack-mern-developer-naukri-e-hire-bengaluru-2-to-4-years-171226013152) |
+| 10:54:50 | Full Stack Developer (AI-Enabled) | Zenara Technologies | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-full-stack-developer-ai-enabled-zenara-technologies-bengaluru-2-to-5-years-161226027103) |
+| 11:02:56 | System Admin - Infra & Cloud: Infrastructure Security Engineer | ZEISS | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-system-admin-infra-cloud-infrastructure-security-engineer-zeiss-bengaluru-2-to-6-years-161226018851) |
