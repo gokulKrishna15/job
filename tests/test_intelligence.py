@@ -83,5 +83,69 @@ class TestIntelligence(unittest.TestCase):
         self.assertEqual(intelligence.answer_for_question("Are you comfortable relocating to Bengaluru?", "", prof), "Yes")
 
 
+    def test_excluded_company_guard(self):
+        self.assertTrue(intelligence.is_excluded_company("Lumbelite", ["Lumbelite"])[0])
+        self.assertTrue(intelligence.is_excluded_company("Lumbelite Technologies Pvt Ltd", ["Lumbelite"])[0])
+        self.assertTrue(intelligence.is_excluded_company("Unknown", ["Lumbelite"], job_url="https://www.naukri.com/job-listings-devops-lumbelite-123")[0])
+        self.assertTrue(intelligence.is_excluded_company("Unknown", ["Lumbelite"], header_text="DevOps Engineer\nLumbelite\n2-4 Yrs")[0])
+        self.assertFalse(intelligence.is_excluded_company("Blackbuck", ["Lumbelite"])[0])
+
+    def test_irrelevant_domains_and_zero_skill_jd_rejected(self):
+        self.assertFalse(intelligence.evaluate_title("Urgent Hiring For Avionics Software Developer (DO178)")[0])
+        self.assertFalse(intelligence.evaluate_title("Software Engineer RF Algorithms")[0])
+        self.assertFalse(intelligence.evaluate_title("IQVIA- Fullstack (Mern Developer)")[0])
+        self.assertFalse(intelligence.evaluate_title("Product Design & Embedded Systems Engineer")[0])
+
+        meta = {
+            "min_exp": 2,
+            "max_exp": 4,
+            "days_ago": 0,
+            "applicants": 5,
+            "jd_text": "Looking for C++ DO178 aerospace testing engineer.",
+        }
+        res = intelligence.score_job("Software Engineer", meta, self.config, title_bonus=0)
+        self.assertFalse(res["should_apply"])
+        self.assertIn("Insufficient Python/DevOps skill match", res["reason"])
+
+    def test_12_lpa_salary_fresher_and_staffing_gates(self):
+        # 1. Low salary rejected
+        self.assertEqual(intelligence.parse_salary_lpa("3.5 - 6 Lacs P.A."), (3.5, 6.0))
+        self.assertEqual(intelligence.parse_salary_lpa("25,000 - 40,000/month"), (3.0, 4.8))
+        low_sal_meta = {
+            "min_exp": 2, "max_exp": 4, "days_ago": 1, "applicants": 10,
+            "max_salary_lpa": 6.0, "jd_text": "Python FastAPI Docker PostgreSQL",
+        }
+        res_low = intelligence.score_job("Python Backend Developer", low_sal_meta, self.config, title_bonus=12, company="Acme Tech")
+        self.assertFalse(res_low["should_apply"])
+        self.assertIn("Salary too low", res_low["reason"])
+
+        # 2. Fresher 0-1 yr rejected
+        fresher_meta = {
+            "min_exp": 0, "max_exp": 1, "days_ago": 1, "applicants": 10,
+            "max_salary_lpa": None, "jd_text": "Python FastAPI Docker PostgreSQL",
+        }
+        res_fresh = intelligence.score_job("Python Developer", fresher_meta, self.config, title_bonus=12, company="Acme Tech")
+        self.assertFalse(res_fresh["should_apply"])
+        self.assertIn("Fresher/entry role", res_fresh["reason"])
+
+        # 3. Staffing agency without disclosed >=10 LPA rejected
+        agency_meta = {
+            "min_exp": 2, "max_exp": 4, "days_ago": 1, "applicants": 10,
+            "max_salary_lpa": None, "jd_text": "Python FastAPI Docker PostgreSQL",
+        }
+        res_agency = intelligence.score_job("Python Developer", agency_meta, self.config, title_bonus=12, company="Tenacious Hr Solution")
+        self.assertFalse(res_agency["should_apply"])
+        self.assertIn("staffing/HR agency", res_agency["reason"])
+
+        # 4. Reliable company with 12-18 LPA passes with high score
+        good_meta = {
+            "min_exp": 2, "max_exp": 4, "days_ago": 1, "applicants": 25,
+            "max_salary_lpa": 18.0, "jd_text": "Python FastAPI Docker Kubernetes AWS PostgreSQL",
+        }
+        res_good = intelligence.score_job("Backend Engineer Python", good_meta, self.config, title_bonus=12, company="Razorpay")
+        self.assertTrue(res_good["should_apply"])
+        self.assertGreaterEqual(res_good["score"], 90)
+
+
 if __name__ == "__main__":
     unittest.main()

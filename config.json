@@ -11,7 +11,7 @@
     "notice_period_days": 30,
     "current_ctc_lpa": "6",
     "expected_ctc_lpa": "12",
-    "target_goal_ctc": ">= 10 LPA (No upper limit — 15, 20, 25+ LPA fully included)",
+    "target_goal_ctc": ">= 10 LPA (No upper limit \u2014 15, 20, 25+ LPA fully included)",
     "skills": [
       "Python",
       "FastAPI",
@@ -28,14 +28,14 @@
     ]
   },
   "keywords": [
-    "Backend Developer Python",
-    "Python Developer",
+    "Python Backend Developer",
     "FastAPI Developer",
-    "DevOps Engineer",
-    "Backend Engineer",
-    "Python Backend",
-    "Cloud Engineer",
-    "Site Reliability Engineer"
+    "DevOps Engineer AWS",
+    "Site Reliability Engineer",
+    "Platform Engineer",
+    "MLOps Engineer",
+    "Cloud Engineer AWS",
+    "Backend Engineer Python"
   ],
   "negative_keywords": [
     "Java",
@@ -51,6 +51,9 @@
     "iOS",
     "Salesforce"
   ],
+  "excluded_companies": [
+    "Lumbelite"
+  ],
   "locations": [
     "Bengaluru",
     "Bangalore",
@@ -59,7 +62,7 @@
   ],
   "experience_years": 2,
   "daily_apply_limit": 50,
-  "min_match_score": 45,
+  "min_match_score": 55,
   "max_per_company_per_day": 2,
   "job_age_days": 7,
   "dry_run": false,
@@ -77,5 +80,6 @@
     "search_btn": "button.qsbSubmit",
     "apply_button": "button:has-text('Apply')",
     "easy_apply_button": "button:has-text('Apply on company site')"
-  }
+  },
+  "target_min_lpa": 10.0
 }
