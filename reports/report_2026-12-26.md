@@ -1,5 +1,5 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 26, 2026 - 10:54 AM  
+**Date**: December 26, 2026 - 11:54 AM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
@@ -7,7 +7,7 @@
 ## 📈 Executive Summary
 
 - **Total Jobs Auto-Applied Today**: `3`
-- **Recommended High-Match External Jobs**: `59`
+- **Recommended High-Match External Jobs**: `57`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
 ### Category Distribution
@@ -47,6 +47,6 @@
 
 | Time | Job Title | Company | Location | Status | Link |
 | :--- | :--- | :--- | :--- | :---: | :--- |
-| 10:33:32 | Python + ML + MLOps | Infosys | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-python-ml-mlops-infosys-hyderabad-pune-bengaluru-3-to-5-years-311026013882) |
-| 10:34:59 | MLOps & Cloud Infrastructure Engineer | Virallens Advertising | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-mlops-cloud-infrastructure-engineer-virallens-advertising-bengaluru-3-to-6-years-161226027577) |
-| 10:43:53 | MLOps Engineer (2-9 Years) | Infosys | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-mlops-engineer-2-9-years-infosys-hyderabad-chennai-delhi-ncr-2-to-7-years-131126030639) |
+| 11:33:47 | Python + ML + MLOps | Infosys | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-python-ml-mlops-infosys-hyderabad-pune-bengaluru-3-to-5-years-311026013882) |
+| 11:35:14 | MLOps & Cloud Infrastructure Engineer | Virallens Advertising | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-mlops-cloud-infrastructure-engineer-virallens-advertising-bengaluru-3-to-6-years-161226027577) |
+| 11:43:49 | MLOps Engineer (2-9 Years) | Infosys | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-mlops-engineer-2-9-years-infosys-hyderabad-chennai-delhi-ncr-2-to-7-years-131126030639) |
