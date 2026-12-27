@@ -12,7 +12,7 @@ DEFAULT_TARGET_KEYWORDS = [
 
     "infrastructure", "software engineer", "software developer",
 
-    "full stack", "fullstack", "api", "automation", "systems engineer"
+    "full stack", "fullstack", "api", "automation", "systems engineer", "sde", "genai", "ai engineer"
 
 ]
 
@@ -407,19 +407,54 @@ def extract_job_metadata(job_page):
     try:
 
         data = job_page.evaluate("""() => {
-
             const body = document.body ? document.body.innerText : '';
-
             const headerEl = document.querySelector("div[class*='jd-header'], section[class*='job-header'], div[class*='jhc__']");
-
             const headerText = headerEl ? headerEl.innerText : body.slice(0, 1500);
-
             const jdEl = document.querySelector("section[class*='job-desc'], div[class*='dang-inner-html'], div[class*='job-desc']");
-
             const jdText = jdEl ? jdEl.innerText : body.slice(0, 6000);
 
-            return { headerText, jdText };
-
+            const greenChecks = [];
+            const redChecks = [];
+            const criteriaNames = ['Early Applicant', 'Keyskills', 'Location', 'Work Experience', 'Industry', 'Department'];
+            const headings = Array.from(document.querySelectorAll('*')).filter(
+                el => el.innerText && el.innerText.includes('What may work for you')
+            );
+            if (headings.length) {
+                let box = headings[headings.length - 1];
+                for (let i = 0; i < 4 && box.parentElement; i++) {
+                    box = box.parentElement;
+                    if (box.innerText.includes('Keyskills') || box.innerText.includes('Work Experience')) break;
+                }
+                const rows = Array.from(box.querySelectorAll('li, div, p, span'));
+                const seen = new Set();
+                for (const row of rows) {
+                    const txt = (row.innerText || '').trim();
+                    const matchedCrit = criteriaNames.find(c => txt === c || (txt.startsWith(c) && txt.length < 35));
+                    if (!matchedCrit || seen.has(matchedCrit)) continue;
+                    seen.add(matchedCrit);
+                    const icon = row.querySelector('i, svg, span[class*="icon"], span') || row.previousElementSibling;
+                    let isGreen = null;
+                    if (icon) {
+                        const cls = (icon.getAttribute('class') || '').toLowerCase();
+                        if (cls.includes('check') || cls.includes('tick') || cls.includes('green') || cls.includes('success')) {
+                            isGreen = true;
+                        } else if (cls.includes('cross') || cls.includes('close') || cls.includes('cancel') || cls.includes('red')) {
+                            isGreen = false;
+                        } else {
+                            const rgb = window.getComputedStyle(icon).color || '';
+                            const m = rgb.match(/rgb\\((\\d+),\\s*(\\d+),\\s*(\\d+)/);
+                            if (m) {
+                                const r = parseInt(m[1], 10), g = parseInt(m[2], 10), b = parseInt(m[3], 10);
+                                if (g > r + 25 && g > b + 15) isGreen = true;
+                                else isGreen = false;
+                            }
+                        }
+                    }
+                    if (isGreen === true) greenChecks.push(matchedCrit);
+                    else if (isGreen === false) redChecks.push(matchedCrit);
+                }
+            }
+            return { headerText, jdText, greenChecks, redChecks };
         }""")
 
     except Exception:
@@ -464,6 +499,8 @@ def extract_job_metadata(job_page):
         "applicants": applicants,
         "min_salary_lpa": min_sal,
         "max_salary_lpa": max_sal,
+        "green_checks": data.get("greenChecks", []),
+        "red_checks": data.get("redChecks", []),
 
     }
 
@@ -521,6 +558,20 @@ def score_job(title, metadata, config, title_bonus=0, company=""):
             "reason": f"Third-party staffing/HR agency without disclosed {target_min_lpa}+ LPA",
             "matched_skills": [],
         }
+
+    # 3b. Naukri "What may work for you?" All-Green Gate
+    green_checks = metadata.get("green_checks") or []
+    red_checks = metadata.get("red_checks") or []
+    ignore_criteria = {c.strip().lower() for c in config.get("ignore_green_criteria", []) if c}
+    filtered_red = [c for c in red_checks if c.lower() not in ignore_criteria]
+    if config.get("require_all_green", False) and (green_checks or red_checks):
+        if filtered_red:
+            return {
+                "should_apply": False,
+                "score": 30,
+                "reason": f"Not all green in Naukri match ({len(green_checks)}/{len(green_checks)+len(red_checks)} green; X: {', '.join(filtered_red)})",
+                "matched_skills": [],
+            }
 
     # 2. Skill overlap in JD
 
@@ -641,6 +692,9 @@ def score_job(title, metadata, config, title_bonus=0, company=""):
             score -= 12
 
 
+
+    if green_checks and not filtered_red:
+        score += 20
 
     if max_salary_lpa is not None:
         if max_salary_lpa >= 12.0:

@@ -28,14 +28,14 @@
     ]
   },
   "keywords": [
-    "Python Backend Developer",
+    "Python Developer",
+    "Backend Developer",
+    "DevOps Engineer",
     "FastAPI Developer",
-    "DevOps Engineer AWS",
     "Site Reliability Engineer",
     "Platform Engineer",
     "MLOps Engineer",
-    "Cloud Engineer AWS",
-    "Backend Engineer Python"
+    "Cloud Engineer"
   ],
   "negative_keywords": [
     "Java",
@@ -81,5 +81,7 @@
     "apply_button": "button:has-text('Apply')",
     "easy_apply_button": "button:has-text('Apply on company site')"
   },
-  "target_min_lpa": 10.0
+  "target_min_lpa": 10.0,
+  "require_all_green": true,
+  "ignore_green_criteria": []
 }

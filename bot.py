@@ -1080,11 +1080,16 @@ def apply_to_jobs(page, config, dry_run=False, force_rerun=False):
 
                                 # Verify button state after click to ensure application was confirmed by Naukri
 
-                                confirm_btn = job_page.query_selector("button:has-text('Applied'), button:has-text('Application sent'), div:has-text('applied successfully')")
-
+                                confirm_btn = job_page.query_selector("button:has-text('Applied'), button:has-text('Application sent'), span:has-text('Applied'), div:has-text('applied successfully')")
                                 confirm_text = (job_page.inner_text("body") or "").lower()
-
-                                if confirm_btn or any(k in confirm_text for k in ["application sent", "applied successfully", "you have applied", "already applied", "thank you for showing interest"]):
+                                btn_after = ""
+                                try:
+                                    btn_now = job_page.query_selector("button#apply-button, button.apply-button")
+                                    if btn_now:
+                                        btn_after = (btn_now.inner_text() or "").strip().lower()
+                                except Exception:
+                                    pass
+                                if confirm_btn or "applied" in btn_after or any(k in confirm_text for k in ["application sent", "application submitted", "applied successfully", "successfully applied", "you have applied", "already applied", "thank you for showing interest", "applied on"]):
 
                                     total_applied += 1
 

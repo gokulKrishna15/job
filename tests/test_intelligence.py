@@ -147,5 +147,23 @@ class TestIntelligence(unittest.TestCase):
         self.assertGreaterEqual(res_good["score"], 90)
 
 
+    def test_require_all_green_widget_gate(self):
+        cfg = dict(self.config, require_all_green=True, ignore_green_criteria=[])
+        partial_meta = {
+            "min_exp": 2, "max_exp": 4, "days_ago": 0, "applicants": 10,
+            "jd_text": "Python FastAPI Docker AWS PostgreSQL",
+            "green_checks": ["Early Applicant", "Keyskills", "Location", "Work Experience", "Industry"],
+            "red_checks": ["Department"],
+        }
+        res_partial = intelligence.score_job("Python Developer", partial_meta, cfg, title_bonus=12, company="Razorpay")
+        self.assertFalse(res_partial["should_apply"])
+        self.assertIn("Not all green", res_partial["reason"])
+
+        all_green_meta = dict(partial_meta, green_checks=partial_meta["green_checks"] + ["Department"], red_checks=[])
+        res_all = intelligence.score_job("Python Developer", all_green_meta, cfg, title_bonus=12, company="Razorpay")
+        self.assertTrue(res_all["should_apply"])
+        self.assertGreaterEqual(res_all["score"], 95)
+
+
 if __name__ == "__main__":
     unittest.main()
