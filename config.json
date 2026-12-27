@@ -83,5 +83,7 @@
   },
   "target_min_lpa": 10.0,
   "require_all_green": true,
-  "ignore_green_criteria": []
+  "ignore_green_criteria": [
+    "Department"
+  ]
 }
