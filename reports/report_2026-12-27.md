@@ -1,5 +1,5 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 27, 2026 - 12:15 PM  
+**Date**: December 27, 2026 - 01:53 PM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
@@ -7,7 +7,7 @@
 ## 📈 Executive Summary
 
 - **Total Jobs Auto-Applied Today**: `0`
-- **Recommended High-Match External Jobs**: `79`
+- **Recommended High-Match External Jobs**: `115`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
 ### Category Distribution
