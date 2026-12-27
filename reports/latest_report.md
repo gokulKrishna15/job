@@ -1,5 +1,5 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 27, 2026 - 11:12 AM  
+**Date**: December 27, 2026 - 12:15 PM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
@@ -7,7 +7,7 @@
 ## 📈 Executive Summary
 
 - **Total Jobs Auto-Applied Today**: `0`
-- **Recommended High-Match External Jobs**: `55`
+- **Recommended High-Match External Jobs**: `79`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
 ### Category Distribution
@@ -31,6 +31,7 @@
 | **95%** | Backend Developer FastAPI | Scimplify | `FastAPI, Backend` | [Apply Now 🔗](https://www.naukri.com/job-listings-backend-developer-fastapi-scimplify-bengaluru-3-to-8-years-180825503016) |
 | **95%** | Python FastAPI Developer | Qloron Technology | `FastAPI, Python` | [Apply Now 🔗](https://www.naukri.com/job-listings-python-fastapi-developer-qloron-pvt-ltd-hyderabad-3-to-5-years-090326501585) |
 | **90%** | Infrastructure Specialist-AWS Platform | IBM | `Platform, AWS` | [Apply Now 🔗](https://www.naukri.com/job-listings-infrastructure-specialist-aws-platform-ibm-india-pvt-limited-bengaluru-2-to-4-years-221226916126) |
+| **90%** | Senior Application Developer - Python Full Stack | Rarr Technologies | `Python, FullStack` | [Apply Now 🔗](https://www.naukri.com/job-listings-senior-application-developer-python-full-stack-rarr-technologies-bengaluru-8-to-10-years-290926504439) |
 | **90%** | Full Stack Developer - Python | Millennium Consulting | `Python, FullStack` | [Apply Now 🔗](https://www.naukri.com/job-listings-full-stack-developer-python-millennium-consulting-india-private-limited-bengaluru-2-to-6-years-241226923241) |
 | **90%** | Team Lead - MLOps / AI DevOps (AWS) | Moody's | `DevOps, AWS` | [Apply Now 🔗](https://www.naukri.com/job-listings-team-lead-mlops-ai-devops-aws-moodys-investors-service-bengaluru-7-to-12-years-230926501607) |
 | **90%** | Python Backend Developer | Logic Planet | `Python, Backend` | [Apply Now 🔗](https://www.naukri.com/job-listings-python-backend-developer-logicplanet-it-services-bengaluru-5-to-9-years-200226505378) |
@@ -39,7 +40,6 @@
 | **85%** | Junior DevOps Engineer | Miratech | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-junior-devops-engineer-miratech-bengaluru-2-to-7-years-211226507152) |
 | **85%** | DevOps Infrastructure Engineer | Cisco | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-devops-infrastructure-engineer-cisco-bengaluru-2-to-4-years-211226502942) |
 | **85%** | AZMAST-Data Engineering-SnapLogic,Snowflake ,Python/ AWS Professional | Clifyx Technology | `Python, AWS` | [Apply Now 🔗](https://www.naukri.com/job-listings-azmast-data-engineering-snaplogic-snowflake-python-aws-professional-clifyx-technology-bengaluru-2-to-4-years-211226500201) |
-| **85%** | Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu | LaunchPD | `Software Eng, Linux` | [Apply Now 🔗](https://www.naukri.com/job-listings-graduate-software-engineer-open-source-and-linux-canonical-ubuntu-launchpd-remote-2-to-5-years-211226502289) |
 
 ---
 
