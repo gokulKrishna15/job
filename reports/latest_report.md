@@ -1,21 +1,21 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 28, 2026 - 12:20 PM  
+**Date**: December 28, 2026 - 01:47 PM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
 
 ## 📈 Executive Summary
 
-- **Total Jobs Auto-Applied Today**: `1`
-- **Recommended High-Match External Jobs**: `95`
+- **Total Jobs Auto-Applied Today**: `3`
+- **Recommended High-Match External Jobs**: `105`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
 ### Category Distribution
-- **DevOps Roles**: 0
+- **DevOps Roles**: 1
 - **Backend Developer Roles**: 0
 - **FastAPI Developer Roles**: 0
 - **Python Developer Roles**: 0
-- **Platform & Full Stack Roles**: 1
+- **Platform & Full Stack Roles**: 2
 - **Software Engineering Roles**: 0
 
 ---
@@ -43,8 +43,10 @@
 
 ---
 
-## 🤖 Auto-Applied Naukri Jobs (1)
+## 🤖 Auto-Applied Naukri Jobs (3)
 
 | Time | Job Title | Company | Location | Status | Link |
 | :--- | :--- | :--- | :--- | :---: | :--- |
 | 11:33:13 | Full Stack Developer | Tenacious Hr Solution | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-full-stack-developer-tenacious-hr-solution-bengaluru-delhi-ncr-mumbai-all-areas-2-to-7-years-281226007160) |
+| 13:09:22 | Octopus Deploy / CI/CD DevOps Engineers | TalentXplore | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-octopus-deploy-ci-cd-devops-engineers-talentxplore-hyderabad-pune-bengaluru-3-to-8-years-281226009485) |
+| 13:11:32 | Fullstack Developer | HOUSE OF VALERION | Bengaluru | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-fullstack-developer-house-of-valerion-bengaluru-2-to-2-years-281226011278) |
