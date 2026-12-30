@@ -1,38 +1,38 @@
 # Weekly Bot Self-Improvement Report (Last 7 Days)
-Generated: 2026-12-30 11:24:38
+Generated: 2026-12-30 12:14:43
 
 ## Summary
-- **Total Runs:** 13 (13 live)
+- **Total Runs:** 14 (14 live)
 - **Total Live Applications:** 10
 - **Unique Companies Reached:** 5
-- **Total Job Cards Evaluated:** 2221
+- **Total Job Cards Evaluated:** 2324
 - **Average Match Score (Applied):** 89.5/100
 
 ## Top Skip Reasons
-- `No target role/tech keyword in title`: 2458
-- `External company site`: 1269
+- `No target role/tech keyword in title`: 2574
+- `External company site`: 1356
 - `Experience mismatch`: 424
-- `Insufficient Python/DevOps skill match in JD`: 360
-- `Seniority mismatch in title`: 251
-- `Excluded stack in title`: 243
-- `Non-target role`: 219
-- `Unconfirmed apply state`: 60
-- `Salary too low`: 52
-- `Company daily cap`: 23
-- `No Apply button`: 21
-- `JD stack mismatch`: 13
+- `Insufficient Python/DevOps skill match in JD`: 363
+- `Seniority mismatch in title`: 266
+- `Excluded stack in title`: 257
+- `Non-target role`: 238
+- `Unconfirmed apply state`: 65
+- `Salary too low`: 58
+- `Company daily cap`: 44
+- `No Apply button`: 22
+- `JD stack mismatch`: 14
 
 ## Keyword Yield
-- **MLOps Engineer**: 3 applied / 625 evaluated
-- **Python Developer**: 2 applied / 188 evaluated
-- **Backend Developer**: 2 applied / 307 evaluated
-- **FastAPI Developer**: 1 applied / 304 evaluated
-- **DevOps Engineer**: 1 applied / 48 evaluated
-- **Cloud Engineer**: 1 applied / 16 evaluated
+- **MLOps Engineer**: 3 applied / 632 evaluated
+- **Python Developer**: 2 applied / 228 evaluated
+- **Backend Developer**: 2 applied / 349 evaluated
+- **FastAPI Developer**: 1 applied / 305 evaluated
+- **DevOps Engineer**: 1 applied / 52 evaluated
+- **Cloud Engineer**: 1 applied / 21 evaluated
 - **Python Backend Developer**: 0 applied / 324 evaluated
 - **DevOps Engineer AWS**: 0 applied / 207 evaluated
-- **Site Reliability Engineer**: 0 applied / 111 evaluated
-- **Platform Engineer**: 0 applied / 49 evaluated
+- **Site Reliability Engineer**: 0 applied / 113 evaluated
+- **Platform Engineer**: 0 applied / 51 evaluated
 - **Cloud Engineer AWS**: 0 applied / 39 evaluated
 - **Backend Engineer Python**: 0 applied / 3 evaluated
 

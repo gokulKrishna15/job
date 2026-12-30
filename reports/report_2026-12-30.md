@@ -1,5 +1,5 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 30, 2026 - 11:24 AM  
+**Date**: December 30, 2026 - 12:14 PM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
@@ -7,7 +7,7 @@
 ## 📈 Executive Summary
 
 - **Total Jobs Auto-Applied Today**: `2`
-- **Recommended High-Match External Jobs**: `67`
+- **Recommended High-Match External Jobs**: `75`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
 ### Category Distribution
@@ -26,6 +26,7 @@
 | Match Score | Job Title | Company | Skills / Tags | Direct Link |
 | :---: | :--- | :--- | :--- | :--- |
 | **98%** | Lead Software Engineer - Python & Devops Engineer | Societe Generale Global Solution Centre | `DevOps, Python, Software Eng` | [Apply Now 🔗](https://www.naukri.com/job-listings-lead-software-engineer-python-devops-engineer-societe-generale-global-solution-centre-bengaluru-1-to-6-years-301226501513) |
+| **95%** | DevOps manager, Software Engineering | R S A | `DevOps, Software Eng` | [Apply Now 🔗](https://www.naukri.com/job-listings-devops-manager-software-engineering-rsa-security-bengaluru-2-to-3-years-301226502978) |
 | **90%** | AWS L2 DevOps engineer | Quadrasystems.net | `DevOps, AWS` | [Apply Now 🔗](https://www.naukri.com/job-listings-aws-l2-devops-engineer-quadrasystems-net-bengaluru-2-to-7-years-291226503033) |
 | **85%** | Data Platform Engineer | Accenture | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-data-platform-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-291226922005) |
 | **85%** | Linux Software Engineer | Qualcomm | `Software Eng, Linux` | [Apply Now 🔗](https://www.naukri.com/job-listings-linux-software-engineer-qualcomm-india-pvt-ltd-bengaluru-2-to-7-years-231226929527) |
@@ -39,7 +40,6 @@
 | **85%** | Platform Engineer | Synthio Labs | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-platform-engineer-synthio-labs-bengaluru-2-to-5-years-291226502102) |
 | **85%** | Senior DevOps and MLOps Engineer | Ekshvaku Tech Innovations | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-senior-devops-and-mlops-engineer-ekshvaku-tech-innovations-remote-3-to-7-years-280126506590) |
 | **80%** | AI Native Software Engineer | Accenture | `Software Eng` | [Apply Now 🔗](https://www.naukri.com/job-listings-ai-native-software-engineer-accenture-solutions-pvt-ltd-bengaluru-1-to-6-years-291226922381) |
-| **80%** | Full Stack Developer - AI | Accenture | `FullStack` | [Apply Now 🔗](https://www.naukri.com/job-listings-full-stack-developer-ai-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-281226904272) |
 
 ---
 
