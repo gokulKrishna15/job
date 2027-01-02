@@ -1,38 +1,38 @@
 # Weekly Bot Self-Improvement Report (Last 7 Days)
-Generated: 2027-01-02 11:00:01
+Generated: 2027-01-02 11:46:47
 
 ## Summary
-- **Total Runs:** 14 (14 live)
+- **Total Runs:** 15 (15 live)
 - **Total Live Applications:** 14
 - **Unique Companies Reached:** 6
-- **Total Job Cards Evaluated:** 2091
+- **Total Job Cards Evaluated:** 2193
 - **Average Match Score (Applied):** 90.2/100
 
 ## Top Skip Reasons
-- `No target role/tech keyword in title`: 2012
-- `External company site`: 1484
+- `No target role/tech keyword in title`: 2129
+- `External company site`: 1569
 - `Experience mismatch`: 355
-- `Non-target role`: 265
-- `Seniority mismatch in title`: 253
-- `Excluded stack in title`: 230
-- `Unconfirmed apply state`: 101
+- `Non-target role`: 292
+- `Seniority mismatch in title`: 268
+- `Excluded stack in title`: 249
+- `Unconfirmed apply state`: 107
 - `Company daily cap`: 89
-- `Salary too low`: 67
-- `Insufficient Python/DevOps skill match in JD`: 23
-- `JD stack mismatch`: 21
-- `No Apply button`: 19
+- `Salary too low`: 73
+- `Insufficient Python/DevOps skill match in JD`: 24
+- `JD stack mismatch`: 24
+- `No Apply button`: 20
 
 ## Keyword Yield
-- **Python Developer**: 6 applied / 435 evaluated
-- **MLOps Engineer**: 3 applied / 642 evaluated
-- **Backend Developer**: 2 applied / 598 evaluated
-- **FastAPI Developer**: 1 applied / 157 evaluated
-- **DevOps Engineer**: 1 applied / 71 evaluated
-- **Cloud Engineer**: 1 applied / 47 evaluated
+- **Python Developer**: 6 applied / 469 evaluated
+- **MLOps Engineer**: 3 applied / 649 evaluated
+- **Backend Developer**: 2 applied / 648 evaluated
+- **FastAPI Developer**: 1 applied / 159 evaluated
+- **DevOps Engineer**: 1 applied / 74 evaluated
+- **Cloud Engineer**: 1 applied / 50 evaluated
 - **Python Backend Developer**: 0 applied / 54 evaluated
 - **DevOps Engineer AWS**: 0 applied / 42 evaluated
-- **Site Reliability Engineer**: 0 applied / 11 evaluated
-- **Platform Engineer**: 0 applied / 34 evaluated
+- **Site Reliability Engineer**: 0 applied / 12 evaluated
+- **Platform Engineer**: 0 applied / 36 evaluated
 - **Cloud Engineer AWS**: 0 applied / 0 evaluated
 - **Backend Engineer Python**: 0 applied / 0 evaluated
 
