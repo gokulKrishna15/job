@@ -1,20 +1,20 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: January 01, 2027 - 12:52 PM  
+**Date**: January 02, 2027 - 11:00 AM  
 **Candidate**: S Gokul Krishna (DevOps Engineer & Backend Developer | Python, FastAPI, Docker, AWS, PostgreSQL, CI/CD)
 
 ---
 
 ## 📈 Executive Summary
 
-- **Total Jobs Auto-Applied Today**: `1`
-- **Recommended High-Match External Jobs**: `62`
+- **Total Jobs Auto-Applied Today**: `0`
+- **Recommended High-Match External Jobs**: `64`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
 ### Category Distribution
 - **DevOps Roles**: 0
 - **Backend Developer Roles**: 0
 - **FastAPI Developer Roles**: 0
-- **Python Developer Roles**: 1
+- **Python Developer Roles**: 0
 - **Platform & Full Stack Roles**: 0
 - **Software Engineering Roles**: 0
 
@@ -31,6 +31,7 @@
 | **85%** | Data Platform Engineer | Accenture | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-data-platform-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-291226922005) |
 | **85%** | Developer II - DevOps Engineering | UST | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-developer-ii-devops-engineering-ust-bengaluru-2-to-3-years-301226501062) |
 | **85%** | Associate/ Sr. Associate - GenAI Platform Engineer | Himalaya Wellness | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-associate-sr-associate-genai-platform-engineer-himalaya-healthcare-ltd-bangalore-rural-1-to-4-years-301226500582) |
+| **85%** | IIoT & Platform Engineering Professional | Pvm Innvensys | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-iiot-platform-engineering-professional-pvm-innvensys-pvt-ltd-hyderabad-2-to-6-years-311226505308) |
 | **85%** | Platform Integration Engineer | Radcube | `Platform` | [Apply Now 🔗](https://www.naukri.com/job-listings-platform-integration-engineer-radcube-bengaluru-2-to-5-years-301226503111) |
 | **85%** | DevOps Engineer (ServiceNow IRM) | Facctum | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-devops-engineer-servicenow-irm-facctum-it-solutions-india-private-limited-bengaluru-1-to-5-years-291226503130) |
 | **85%** | Sr Engineer - DevOps (DVO) | Microland | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-sr-engineer-devops-dvo-microland-limited-bengaluru-1-to-2-years-281226501781) |
@@ -39,12 +40,10 @@
 | **85%** | Senior DevOps and MLOps Engineer | Ekshvaku Tech Innovations | `DevOps` | [Apply Now 🔗](https://www.naukri.com/job-listings-senior-devops-and-mlops-engineer-ekshvaku-tech-innovations-remote-3-to-7-years-280126506590) |
 | **80%** | AI Native Software Engineer | Accenture | `Software Eng` | [Apply Now 🔗](https://www.naukri.com/job-listings-ai-native-software-engineer-accenture-solutions-pvt-ltd-bengaluru-1-to-6-years-291226922381) |
 | **80%** | Full Stack Developer - AI | Accenture | `FullStack` | [Apply Now 🔗](https://www.naukri.com/job-listings-full-stack-developer-ai-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-281226904272) |
-| **80%** | Custom Software Engineer | Accenture | `Software Eng` | [Apply Now 🔗](https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-281226902787) |
 
 ---
 
-## 🤖 Auto-Applied Naukri Jobs (1)
+## 🤖 Auto-Applied Naukri Jobs (0)
 
 | Time | Job Title | Company | Location | Status | Link |
 | :--- | :--- | :--- | :--- | :---: | :--- |
-| 11:07:39 | Python Fullstack Developer | Infosys | Hyderabad | `APPLIED` | [View 🔗](https://www.naukri.com/job-listings-python-fullstack-developer-infosys-hyderabad-pune-ahmedabad-0-to-2-years-291226024140) |
